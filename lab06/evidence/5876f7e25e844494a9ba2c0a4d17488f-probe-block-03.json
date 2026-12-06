@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "06",
+    "run_id": "5876f7e25e844494a9ba2c0a4d17488f",
+    "captured_at": "2026-12-01T02:38:52.754467+00:00",
+    "stage": "probe-block-03"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\evidence_probe_03.py"
+  ],
+  "exit_code": 0,
+  "stdout": "--- d01 ---\ncitations=1\nanswer=证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。\n--- d11 ---\ncitations=2\nanswer=证据摘录（非大语言模型）：\n[upload@v1:0-70] 资料上传要求：仅上传获得授权的教学资料。上传前删除姓名、手机号码、身份证号等个人信息。原始资料保留30天，删除请求须同时处理索引副本与缓存。\n[cache@v1:0-69] 回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。\n",
+  "stderr": ""
+}

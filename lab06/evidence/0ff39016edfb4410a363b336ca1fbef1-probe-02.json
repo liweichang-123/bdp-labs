@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "06",
+    "run_id": "0ff39016edfb4410a363b336ca1fbef1",
+    "captured_at": "2026-12-01T02:29:14.593984+00:00",
+    "stage": "probe-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.common import read_json,OUT; r=read_json(OUT/'lab06/evaluation_dev_extractive.json'); print([(x['qid'],x['recall_at_k'],x['result']['refused']) for x in r['details']])"
+  ],
+  "exit_code": 0,
+  "stdout": "[('d01', 1.0, False), ('d02', 1.0, False), ('d03', 1.0, False), ('d04', 1.0, False), ('d05', None, True), ('d06', 1.0, False), ('d07', None, True), ('d08', None, True), ('d09', 1.0, False), ('d10', 1.0, False), ('d11', 1.0, False), ('d12', 1.0, False)]\n",
+  "stderr": ""
+}

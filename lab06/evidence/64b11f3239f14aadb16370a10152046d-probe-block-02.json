@@ -1,0 +1,33 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "06",
+    "run_id": "64b11f3239f14aadb16370a10152046d",
+    "captured_at": "2026-12-01T02:30:14.893440+00:00",
+    "stage": "probe-block-02"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab06/threshold_sweep_dev.json",
+      "sha256": "2e80f12cdd43cb2f49af9f1b873778a8d05dcc591c5d990e13982eb8dac61277",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311306",
+        "experiment_id": "06",
+        "run_id": "64b11f3239f14aadb16370a10152046d",
+        "captured_at": "2026-12-01T02:30:14.893440+00:00",
+        "stage": "probe-block-02"
+      }
+    }
+  ],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\evidence_probe_02.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{'threshold': 0.05, 'answerable_accept_rate': 1.0, 'unanswerable_refusal_rate': 1.0, 'decision_accuracy': 1.0}\n{'threshold': 0.13, 'answerable_accept_rate': 1.0, 'unanswerable_refusal_rate': 1.0, 'decision_accuracy': 1.0}\n{'threshold': 0.4, 'answerable_accept_rate': 0.6666666666666666, 'unanswerable_refusal_rate': 1.0, 'decision_accuracy': 0.75}\n",
+  "stderr": ""
+}

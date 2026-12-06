@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "06",
+    "run_id": "9a6e94f0ae814d69aaea86045fc0489d",
+    "captured_at": "2026-12-01T02:33:16.970323+00:00",
+    "stage": "probe-07"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.common import read_json,OUT; r=read_json(OUT/'lab06/evaluation_dev_extractive.json'); print([(x['qid'], round(x['result'].get('hits',[{}])[0].get('lexical_cosine',0),3) if x['result'].get('hits') else 0, x['result']['refused']) for x in r['details']])"
+  ],
+  "exit_code": 0,
+  "stdout": "[('d01', 0.628, False), ('d02', 0.649, False), ('d03', 0.607, False), ('d04', 0.391, False), ('d05', 0.034, True), ('d06', 0.628, False), ('d07', 0.0, True), ('d08', 0.103, True), ('d09', 0.333, False), ('d10', 0.461, False), ('d11', 0.293, False), ('d12', 0.555, False)]\n",
+  "stderr": ""
+}

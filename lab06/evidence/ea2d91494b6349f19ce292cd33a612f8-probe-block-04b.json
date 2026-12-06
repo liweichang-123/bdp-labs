@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "06",
+    "run_id": "ea2d91494b6349f19ce292cd33a612f8",
+    "captured_at": "2026-12-01T02:43:30.476280+00:00",
+    "stage": "probe-block-04b"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\evidence_probe_04b.py"
+  ],
+  "exit_code": 0,
+  "stdout": "question=用完时间后排队怎么算？\nrefused=True\nreason=insufficient_evidence\n",
+  "stderr": ""
+}
