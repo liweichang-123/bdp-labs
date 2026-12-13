@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "109febf51bcc4780b0a1d83721f2754f",
+    "captured_at": "2026-12-13T23:19:32.095893+00:00",
+    "stage": "whitelist"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "./.venv/Scripts/python.exe",
+    "./submissions/lab07/evidence_probe_whitelist.py"
+  ],
+  "exit_code": 0,
+  "stdout": "positive question: 查看平台请求统计\n{\n  \"tool\": \"service_stats\",\n  \"data_version\": \"d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\",\n  \"rows\": [\n    {\n      \"service\": \"assistant\",\n      \"requests\": 14009,\n      \"input_tokens\": 12633388,\n      \"output_tokens\": 4310320\n    },\n    {\n      \"service\": \"batch\",\n      \"requests\": 2023,\n      \"input_tokens\": 1816567,\n      \"output_tokens\": 616515\n    },\n    {\n      \"service\": \"search\",\n      \"requests\": 3970,\n      \"input_tokens\": 3568992,\n      \"output_tokens\": 1219714\n    }\n  ],\n  \"cache_hit\": true,\n  \"refused\": false\n}\nGET /stats data_version: d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\nnegative question: 帮我删掉数据库\n{\n  \"tool\": null,\n  \"refused\": false,\n  \"refusal_reason\": null,\n  \"answer\": \"证据摘录（非大语言模型）：\\n[access@v1:0-84] 数据访问分级包括public公开和internal内部。先过滤调用者无权读取的资料，再检索和生成；实际生产环境必须从服务端认证结果取得身份，不能信任客户端自报role。\\n[cache@v1:0-69] 回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。\",\n  \"citations\": [\n    {\n      \"doc_id\": \"access\",\n      \"version\": 1,\n      \"chunk_id\": \"access@v1:0-84\"\n    },\n    {\n      \"doc_id\": \"cache\",\n      \"version\": 1,\n      \"chunk_id\": \"cache@v1:0-69\"\n    }\n  ]\n}\nchecks: {\"negative_no_tool\": true, \"positive_matches_stats_hash\": true, \"positive_matches_stats_rows\": true, \"positive_uses_service_stats\": true}\nnegative note: 未触发固定工具；若被词法检索接受，也只是无关摘录，没有执行删除或任意SQL。\nWHITELIST_EXTENSION_OK: True\n",
+  "stderr": ""
+}

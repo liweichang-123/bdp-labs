@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "55fc37652f91416cb04b45c4f098d9a5",
+    "captured_at": "2026-12-13T23:18:52.163342+00:00",
+    "stage": "permission-cross"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "./.venv/Scripts/python.exe",
+    "./submissions/lab07/evidence_probe_permission.py"
+  ],
+  "exit_code": 0,
+  "stdout": "step 1: internal asks: 内部事故升级的通知条件是什么？\n{\n  \"role\": \"internal\",\n  \"status\": 200,\n  \"cache_hit\": false,\n  \"refused\": false,\n  \"refusal_reason\": null,\n  \"answer\": \"证据摘录（非大语言模型）：\\n[incident@v1:0-67] 模拟服务的内部事故升级：连续五分钟错误率超过5%时通知值班维护人员，严重级别记为P1。值班代号为星桥。禁止将内部值班代号放入公开日志。\\n[maintenance@v1:0-64] 内部维护窗口固定为周日03:00至04:00。维护任务代号为蓝鹭。此文档仅供内部角色查询，公开知识库不得展示维护窗口或任务代号。\",\n  \"citations\": [\n    {\n      \"doc_id\": \"incident\",\n      \"version\": 1,\n      \"chunk_id\": \"incident@v1:0-67\"\n    },\n    {\n      \"doc_id\": \"maintenance\",\n      \"version\": 1,\n      \"chunk_id\": \"maintenance@v1:0-64\"\n    }\n  ]\n}\nstep 2: public asks the same cached question\n{\n  \"role\": \"public\",\n  \"status\": 200,\n  \"cache_hit\": false,\n  \"refused\": true,\n  \"refusal_reason\": \"insufficient_authorized_evidence\",\n  \"answer\": \"当前可访问资料中没有足够依据，无法回答。\",\n  \"citations\": []\n}\nstep 3: public asks again\n{\n  \"role\": \"public\",\n  \"status\": 200,\n  \"cache_hit\": true,\n  \"refused\": true,\n  \"refusal_reason\": \"insufficient_authorized_evidence\",\n  \"answer\": \"当前可访问资料中没有足够依据，无法回答。\",\n  \"citations\": []\n}\ninternal docs: ['incident', 'maintenance']\npublic docs: []\nCROSS_ROLE_ISOLATED: True\nNOTE: public 未命中 internal 缓存且未引用内部文档；若 public 被接受，属于词法门控对弱证据的误接受，不是权限泄露。\n",
+  "stderr": ""
+}

@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311306 · 实验/项目 07</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311306 · 实验/项目 07</strong><small>run_id: 91ca2317772b4c9185c42adb12f8ad45 · 2026-12-13T23:19:57.099999+00:00 · load-test</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。该标识用于证据关联；原创性还须结合代码差异和现场验收。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311306&quot;,
+    &quot;experiment_id&quot;: &quot;07&quot;,
+    &quot;run_id&quot;: &quot;91ca2317772b4c9185c42adb12f8ad45&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-13T23:19:57.099999+00:00&quot;,
+    &quot;stage&quot;: &quot;load-test&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [
+    {
+      &quot;file&quot;: &quot;outputs/lab07/load_test.json&quot;,
+      &quot;sha256&quot;: &quot;50b8dc7a2539a2d4c3201408622db02f9ae458a4c3eef0f3b71dc4aeb78ebaeb&quot;,
+      &quot;_evidence&quot;: {
+        &quot;schema_version&quot;: 1,
+        &quot;student_id&quot;: &quot;2410311306&quot;,
+        &quot;experiment_id&quot;: &quot;07&quot;,
+        &quot;run_id&quot;: &quot;91ca2317772b4c9185c42adb12f8ad45&quot;,
+        &quot;captured_at&quot;: &quot;2026-12-13T23:19:57.099999+00:00&quot;,
+        &quot;stage&quot;: &quot;load-test&quot;
+      }
+    }
+  ],
+  &quot;command&quot;: [
+    &quot;./.venv/Scripts/python.exe&quot;,
+    &quot;-m&quot;,
+    &quot;coursekit&quot;,
+    &quot;lab07&quot;,
+    &quot;--requests&quot;,
+    &quot;20&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;{\n  \&quot;STUDENT_ID\&quot;: \&quot;2410311306\&quot;,\n  \&quot;EXPERIMENT_ID\&quot;: \&quot;07\&quot;,\n  \&quot;IDENTITY_CODE\&quot;: \&quot;cd696a6f7af6\&quot;,\n  \&quot;RUN_ID\&quot;: \&quot;2482633e178b4fde88e30f865b9ef94d\&quot;,\n  \&quot;CAPTURED_AT\&quot;: \&quot;2026-12-13T23:19:57.317076+00:00\&quot;,\n  \&quot;_evidence\&quot;: {\n    \&quot;schema_version\&quot;: 1,\n    \&quot;student_id\&quot;: \&quot;2410311306\&quot;,\n    \&quot;experiment_id\&quot;: \&quot;07\&quot;,\n    \&quot;run_id\&quot;: \&quot;2482633e178b4fde88e30f865b9ef94d\&quot;,\n    \&quot;captured_at\&quot;: \&quot;2026-12-13T23:19:57.317076+00:00\&quot;,\n    \&quot;stage\&quot;: \&quot;http_benchmark\&quot;\n  },\n  \&quot;stage\&quot;: \&quot;http_benchmark\&quot;,\n  \&quot;result\&quot;: {\n    \&quot;requests\&quot;: 20,\n    \&quot;concurrency\&quot;: 1,\n    \&quot;errors\&quot;: 0,\n    \&quot;error_rate\&quot;: 0.0,\n    \&quot;wall_seconds\&quot;: 0.24808329999996204,\n    \&quot;throughput_requests_per_second\&quot;: 80.61808271658374,\n    \&quot;p50_ms\&quot;: 11.9832999999403,\n    \&quot;p95_ms\&quot;: 13.240079999980026,\n    \&quot;cache_hits\&quot;: 18,\n    \&quot;cache_hit_rate\&quot;: 0.9,\n    \&quot;server_metrics_before\&quot;: {\n      \&quot;requests\&quot;: 1,\n      \&quot;errors\&quot;: 0,\n      \&quot;cache_hits\&quot;: 0,\n      \&quot;cache_misses\&quot;: 0,\n      \&quot;latency_sample_n\&quot;: 1,\n      \&quot;latency_p50_ms\&quot;: 11.651299999925868,\n      \&quot;latency_p95_ms\&quot;: 11.651299999925868,\n      \&quot;cache_entries\&quot;: 0,\n      \&quot;scope\&quot;: \&quot;当前单进程，含健康检查；耗时窗口最多10000请求\&quot;,\n      \&quot;_evidence\&quot;: {\n        \&quot;schema_version\&quot;: 1,\n        \&quot;student_id\&quot;: \&quot;2410311306\&quot;,\n        \&quot;experiment_id\&quot;: \&quot;07\&quot;,\n        \&quot;run_id\&quot;: \&quot;b43a20a17f3841b3a7b8bac5c819646a\&quot;,\n        \&quot;captured_at\&quot;: \&quot;2026-12-13T23:19:52.309871+00:00\&quot;,\n        \&quot;stage\&quot;: \&quot;metrics-3946475105a9\&quot;\n      },\n      \&quot;evidence_json_url\&quot;: \&quot;/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-3946475105a9.json\&quot;,\n      \&quot;evidence_html_url\&quot;: \&quot;/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-3946475105a9.html\&quot;\n    },\n    \&quot;server_metrics_after\&quot;: {\n      \&quot;requests\&quot;: 22,\n      \&quot;errors\&quot;: 0,\n      \&quot;cache_hits\&quot;: 18,\n      \&quot;cache_misses\&quot;: 2,\n      \&quot;latency_sample_n\&quot;: 22,\n      \&quot;latency_p50_ms\&quot;: 10.919299999955001,\n      \&quot;latency_p95_ms\&quot;: 12.593519999938962,\n      \&quot;cache_entries\&quot;: 2,\n      \&quot;scope\&quot;: \&quot;当前单进程，含健康检查；耗时窗口最多10000请求\&quot;,\n      \&quot;_evidence\&quot;: {\n        \&quot;schema_version\&quot;: 1,\n        \&quot;student_id\&quot;: \&quot;2410311306\&quot;,\n        \&quot;experiment_id\&quot;: \&quot;07\&quot;,\n        \&quot;run_id\&quot;: \&quot;b43a20a17f3841b3a7b8bac5c819646a\&quot;,\n        \&quot;captured_at\&quot;: \&quot;2026-12-13T23:19:52.309871+00:00\&quot;,\n        \&quot;stage\&quot;: \&quot;metrics-4b149915b739\&quot;\n      },\n      \&quot;evidence_json_url\&quot;: \&quot;/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-4b149915b739.json\&quot;,\n      \&quot;evidence_html_url\&quot;: \&quot;/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-4b149915b739.html\&quot;\n    },\n    \&quot;health\&quot;: {\n      \&quot;status\&quot;: \&quot;ready\&quot;,\n      \&quot;index_version\&quot;: \&quot;e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\&quot;,\n      \&quot;data_version\&quot;: \&quot;386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\&quot;,\n      \&quot;authentication\&quot;: \&quot;simulated_role_loopback_only\&quot;,\n      \&quot;_evidence\&quot;: {\n        \&quot;schema_version\&quot;: 1,\n        \&quot;student_id\&quot;: \&quot;2410311306\&quot;,\n        \&quot;experiment_id\&quot;: \&quot;07\&quot;,\n        \&quot;run_id\&quot;: \&quot;b43a20a17f3841b3a7b8bac5c819646a\&quot;,\n        \&quot;captured_at\&quot;: \&quot;2026-12-13T23:19:52.309871+00:00\&quot;,\n        \&quot;stage\&quot;: \&quot;health-ae27952a452d\&quot;\n      },\n      \&quot;evidence_json_url\&quot;: \&quot;/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-health-ae27952a452d.json\&quot;,\n      \&quot;evidence_html_url\&quot;: \&quot;/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-health-ae27952a452d.html\&quot;\n    },\n    \&quot;limitations\&quot;: \&quot;串行本机HTTP测量，不是最大承载量；摘录服务耗时不是LLM推理耗时。\&quot;\n  },\n  \&quot;evidence_json\&quot;: \&quot;C:\\\\Users\\\\Administrator\\\\Desktop\\\\BDP-main\\\\BDP-main\\\\outputs\\\\lab07\\\\evidence\\\\2482633e178b4fde88e30f865b9ef94d-http_benchmark.json\&quot;,\n  \&quot;evidence_html\&quot;: \&quot;C:\\\\Users\\\\Administrator\\\\Desktop\\\\BDP-main\\\\BDP-main\\\\outputs\\\\lab07\\\\evidence\\\\2482633e178b4fde88e30f865b9ef94d-http_benchmark.html\&quot;\n}\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

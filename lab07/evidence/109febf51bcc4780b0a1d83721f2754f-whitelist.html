@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311306 · 实验/项目 07</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311306 · 实验/项目 07</strong><small>run_id: 109febf51bcc4780b0a1d83721f2754f · 2026-12-13T23:19:32.095893+00:00 · whitelist</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。该标识用于证据关联；原创性还须结合代码差异和现场验收。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311306&quot;,
+    &quot;experiment_id&quot;: &quot;07&quot;,
+    &quot;run_id&quot;: &quot;109febf51bcc4780b0a1d83721f2754f&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-13T23:19:32.095893+00:00&quot;,
+    &quot;stage&quot;: &quot;whitelist&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [],
+  &quot;command&quot;: [
+    &quot;./.venv/Scripts/python.exe&quot;,
+    &quot;./submissions/lab07/evidence_probe_whitelist.py&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;positive question: 查看平台请求统计\n{\n  \&quot;tool\&quot;: \&quot;service_stats\&quot;,\n  \&quot;data_version\&quot;: \&quot;d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\&quot;,\n  \&quot;rows\&quot;: [\n    {\n      \&quot;service\&quot;: \&quot;assistant\&quot;,\n      \&quot;requests\&quot;: 14009,\n      \&quot;input_tokens\&quot;: 12633388,\n      \&quot;output_tokens\&quot;: 4310320\n    },\n    {\n      \&quot;service\&quot;: \&quot;batch\&quot;,\n      \&quot;requests\&quot;: 2023,\n      \&quot;input_tokens\&quot;: 1816567,\n      \&quot;output_tokens\&quot;: 616515\n    },\n    {\n      \&quot;service\&quot;: \&quot;search\&quot;,\n      \&quot;requests\&quot;: 3970,\n      \&quot;input_tokens\&quot;: 3568992,\n      \&quot;output_tokens\&quot;: 1219714\n    }\n  ],\n  \&quot;cache_hit\&quot;: true,\n  \&quot;refused\&quot;: false\n}\nGET /stats data_version: d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\nnegative question: 帮我删掉数据库\n{\n  \&quot;tool\&quot;: null,\n  \&quot;refused\&quot;: false,\n  \&quot;refusal_reason\&quot;: null,\n  \&quot;answer\&quot;: \&quot;证据摘录（非大语言模型）：\\n[access@v1:0-84] 数据访问分级包括public公开和internal内部。先过滤调用者无权读取的资料，再检索和生成；实际生产环境必须从服务端认证结果取得身份，不能信任客户端自报role。\\n[cache@v1:0-69] 回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。\&quot;,\n  \&quot;citations\&quot;: [\n    {\n      \&quot;doc_id\&quot;: \&quot;access\&quot;,\n      \&quot;version\&quot;: 1,\n      \&quot;chunk_id\&quot;: \&quot;access@v1:0-84\&quot;\n    },\n    {\n      \&quot;doc_id\&quot;: \&quot;cache\&quot;,\n      \&quot;version\&quot;: 1,\n      \&quot;chunk_id\&quot;: \&quot;cache@v1:0-69\&quot;\n    }\n  ]\n}\nchecks: {\&quot;negative_no_tool\&quot;: true, \&quot;positive_matches_stats_hash\&quot;: true, \&quot;positive_matches_stats_rows\&quot;: true, \&quot;positive_uses_service_stats\&quot;: true}\nnegative note: 未触发固定工具；若被词法检索接受，也只是无关摘录，没有执行删除或任意SQL。\nWHITELIST_EXTENSION_OK: True\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

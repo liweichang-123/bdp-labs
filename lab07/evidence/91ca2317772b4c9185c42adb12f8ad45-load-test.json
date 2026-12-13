@@ -1,0 +1,37 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "91ca2317772b4c9185c42adb12f8ad45",
+    "captured_at": "2026-12-13T23:19:57.099999+00:00",
+    "stage": "load-test"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab07/load_test.json",
+      "sha256": "50b8dc7a2539a2d4c3201408622db02f9ae458a4c3eef0f3b71dc4aeb78ebaeb",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311306",
+        "experiment_id": "07",
+        "run_id": "91ca2317772b4c9185c42adb12f8ad45",
+        "captured_at": "2026-12-13T23:19:57.099999+00:00",
+        "stage": "load-test"
+      }
+    }
+  ],
+  "command": [
+    "./.venv/Scripts/python.exe",
+    "-m",
+    "coursekit",
+    "lab07",
+    "--requests",
+    "20"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"STUDENT_ID\": \"2410311306\",\n  \"EXPERIMENT_ID\": \"07\",\n  \"IDENTITY_CODE\": \"cd696a6f7af6\",\n  \"RUN_ID\": \"2482633e178b4fde88e30f865b9ef94d\",\n  \"CAPTURED_AT\": \"2026-12-13T23:19:57.317076+00:00\",\n  \"_evidence\": {\n    \"schema_version\": 1,\n    \"student_id\": \"2410311306\",\n    \"experiment_id\": \"07\",\n    \"run_id\": \"2482633e178b4fde88e30f865b9ef94d\",\n    \"captured_at\": \"2026-12-13T23:19:57.317076+00:00\",\n    \"stage\": \"http_benchmark\"\n  },\n  \"stage\": \"http_benchmark\",\n  \"result\": {\n    \"requests\": 20,\n    \"concurrency\": 1,\n    \"errors\": 0,\n    \"error_rate\": 0.0,\n    \"wall_seconds\": 0.24808329999996204,\n    \"throughput_requests_per_second\": 80.61808271658374,\n    \"p50_ms\": 11.9832999999403,\n    \"p95_ms\": 13.240079999980026,\n    \"cache_hits\": 18,\n    \"cache_hit_rate\": 0.9,\n    \"server_metrics_before\": {\n      \"requests\": 1,\n      \"errors\": 0,\n      \"cache_hits\": 0,\n      \"cache_misses\": 0,\n      \"latency_sample_n\": 1,\n      \"latency_p50_ms\": 11.651299999925868,\n      \"latency_p95_ms\": 11.651299999925868,\n      \"cache_entries\": 0,\n      \"scope\": \"当前单进程，含健康检查；耗时窗口最多10000请求\",\n      \"_evidence\": {\n        \"schema_version\": 1,\n        \"student_id\": \"2410311306\",\n        \"experiment_id\": \"07\",\n        \"run_id\": \"b43a20a17f3841b3a7b8bac5c819646a\",\n        \"captured_at\": \"2026-12-13T23:19:52.309871+00:00\",\n        \"stage\": \"metrics-3946475105a9\"\n      },\n      \"evidence_json_url\": \"/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-3946475105a9.json\",\n      \"evidence_html_url\": \"/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-3946475105a9.html\"\n    },\n    \"server_metrics_after\": {\n      \"requests\": 22,\n      \"errors\": 0,\n      \"cache_hits\": 18,\n      \"cache_misses\": 2,\n      \"latency_sample_n\": 22,\n      \"latency_p50_ms\": 10.919299999955001,\n      \"latency_p95_ms\": 12.593519999938962,\n      \"cache_entries\": 2,\n      \"scope\": \"当前单进程，含健康检查；耗时窗口最多10000请求\",\n      \"_evidence\": {\n        \"schema_version\": 1,\n        \"student_id\": \"2410311306\",\n        \"experiment_id\": \"07\",\n        \"run_id\": \"b43a20a17f3841b3a7b8bac5c819646a\",\n        \"captured_at\": \"2026-12-13T23:19:52.309871+00:00\",\n        \"stage\": \"metrics-4b149915b739\"\n      },\n      \"evidence_json_url\": \"/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-4b149915b739.json\",\n      \"evidence_html_url\": \"/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-4b149915b739.html\"\n    },\n    \"health\": {\n      \"status\": \"ready\",\n      \"index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\",\n      \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\",\n      \"authentication\": \"simulated_role_loopback_only\",\n      \"_evidence\": {\n        \"schema_version\": 1,\n        \"student_id\": \"2410311306\",\n        \"experiment_id\": \"07\",\n        \"run_id\": \"b43a20a17f3841b3a7b8bac5c819646a\",\n        \"captured_at\": \"2026-12-13T23:19:52.309871+00:00\",\n        \"stage\": \"health-ae27952a452d\"\n      },\n      \"evidence_json_url\": \"/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-health-ae27952a452d.json\",\n      \"evidence_html_url\": \"/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-health-ae27952a452d.html\"\n    },\n    \"limitations\": \"串行本机HTTP测量，不是最大承载量；摘录服务耗时不是LLM推理耗时。\"\n  },\n  \"evidence_json\": \"C:\\\\Users\\\\Administrator\\\\Desktop\\\\BDP-main\\\\BDP-main\\\\outputs\\\\lab07\\\\evidence\\\\2482633e178b4fde88e30f865b9ef94d-http_benchmark.json\",\n  \"evidence_html\": \"C:\\\\Users\\\\Administrator\\\\Desktop\\\\BDP-main\\\\BDP-main\\\\outputs\\\\lab07\\\\evidence\\\\2482633e178b4fde88e30f865b9ef94d-http_benchmark.html\"\n}\n",
+  "stderr": ""
+}

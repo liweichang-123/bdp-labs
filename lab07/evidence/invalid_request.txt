@@ -1,0 +1,29 @@
+预期失败与恢复：非法 role（422）
+
+证据运行：eab8f928300642cd9afcd64f69dfb1fc-invalid-request（capture，stage=invalid-request，exit_code=0）
+服务会话 run_id：82b0db42fa404b67aaa116fd0c626ca5
+对应服务响应：82b0db42fa404b67aaa116fd0c626ca5-invalid_request-66471fc124e9.json / .html
+
+1. 故意失败请求
+POST http://127.0.0.1:8000/ask
+请求体：{"question": "学生配额是多少？", "role": "administrator"}
+
+真实响应状态：422
+真实响应 detail：
+
+1 validation error:
+  {'type': 'literal_error', 'loc': ('body', 'role'), 'msg': "Input should be 'public' or 'internal'", 'input': 'administrator', 'ctx': {'expected': "'public' or 'internal'"}}
+  File "C:\Users\Administrator\Desktop\BDP-main\BDP-main\coursekit\service.py", line 173, in ask_endpoint
+    POST /ask
+
+说明：Pydantic 在进入业务处理前按 Literal["public","internal"] 拒绝 administrator，服务没有崩溃，也没有执行检索或工具。
+
+2. 恢复请求
+POST /ask，question="模拟服务的用户每周CPU推理配额是多少分钟？"，role="public"
+真实响应状态：200
+role：public
+answer 摘要：证据摘录引用 quota@v2:0-54，内容为“每个用户每周有120分钟CPU推理时间……”。
+cache_hit：true（该问题在此前真实请求中已缓存）
+
+3. 记录边界
+这次 422 是计划内的参数验证失败，单独记录，不混入正式 20 次业务请求的错误率；正式 20 请求的 errors=0。

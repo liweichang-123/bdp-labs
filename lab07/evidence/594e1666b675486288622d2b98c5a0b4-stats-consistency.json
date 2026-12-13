@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "594e1666b675486288622d2b98c5a0b4",
+    "captured_at": "2026-12-13T23:18:39.664260+00:00",
+    "stage": "stats-consistency"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "./.venv/Scripts/python.exe",
+    "./submissions/lab07/evidence_probe_stats.py"
+  ],
+  "exit_code": 0,
+  "stdout": "GET /stats status: 200\nstats.data_version: d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\nstats.rows: [{\"input_tokens\": 12633388, \"output_tokens\": 4310320, \"requests\": 14009, \"service\": \"assistant\"}, {\"input_tokens\": 1816567, \"output_tokens\": 616515, \"requests\": 2023, \"service\": \"batch\"}, {\"input_tokens\": 3568992, \"output_tokens\": 1219714, \"requests\": 3970, \"service\": \"search\"}]\nask.tool: service_stats ask.cache_hit: True\nask.data_version: d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\nask.rows: [{\"input_tokens\": 12633388, \"output_tokens\": 4310320, \"requests\": 14009, \"service\": \"assistant\"}, {\"input_tokens\": 1816567, \"output_tokens\": 616515, \"requests\": 2023, \"service\": \"batch\"}, {\"input_tokens\": 3568992, \"output_tokens\": 1219714, \"requests\": 3970, \"service\": \"search\"}]\ndisk.sha256: d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\ndisk.rows: [{\"input_tokens\": 12633388, \"output_tokens\": 4310320, \"requests\": 14009, \"service\": \"assistant\"}, {\"input_tokens\": 1816567, \"output_tokens\": 616515, \"requests\": 2023, \"service\": \"batch\"}, {\"input_tokens\": 3568992, \"output_tokens\": 1219714, \"requests\": 3970, \"service\": \"search\"}]\nchecks: {\"ask_vs_stats_hash\": true, \"ask_vs_stats_rows\": true, \"index_version_same\": true, \"stats_vs_disk_hash\": true, \"stats_vs_disk_rows\": true}\nCONSISTENT: True\n",
+  "stderr": ""
+}

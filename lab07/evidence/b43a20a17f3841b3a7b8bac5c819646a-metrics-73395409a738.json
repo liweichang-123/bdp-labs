@@ -1,0 +1,33 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "b43a20a17f3841b3a7b8bac5c819646a",
+    "captured_at": "2026-12-13T23:19:52.309871+00:00",
+    "stage": "metrics-73395409a738"
+  },
+  "result": {
+    "requests": 24,
+    "errors": 0,
+    "cache_hits": 18,
+    "cache_misses": 2,
+    "latency_sample_n": 24,
+    "latency_p50_ms": 10.815750000006119,
+    "latency_p95_ms": 12.495359999945775,
+    "cache_entries": 2,
+    "scope": "当前单进程，含健康检查；耗时窗口最多10000请求",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311306",
+      "experiment_id": "07",
+      "run_id": "b43a20a17f3841b3a7b8bac5c819646a",
+      "captured_at": "2026-12-13T23:19:52.309871+00:00",
+      "stage": "metrics-73395409a738"
+    },
+    "evidence_json_url": "/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-73395409a738.json",
+    "evidence_html_url": "/evidence-files/b43a20a17f3841b3a7b8bac5c819646a-metrics-73395409a738.html"
+  },
+  "artifacts": []
+}

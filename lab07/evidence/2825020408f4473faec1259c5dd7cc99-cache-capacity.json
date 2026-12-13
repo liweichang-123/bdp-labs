@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "2825020408f4473faec1259c5dd7cc99",
+    "captured_at": "2026-12-13T23:19:14.893417+00:00",
+    "stage": "cache-capacity"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "./.venv/Scripts/python.exe",
+    "./submissions/lab07/evidence_probe_cache_capacity.py"
+  ],
+  "exit_code": 0,
+  "stdout": "cache capacity is set to 2 in coursekit/service.py; service restarted\n{\n  \"question\": \"模拟服务的用户每周CPU推理配额是多少分钟？\",\n  \"cache_hit\": false,\n  \"refused\": false,\n  \"refusal_reason\": null,\n  \"answer\": \"证据摘录（非大语言模型）：\\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。\\n[queue@v1:0-79] 模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。\"\n}\n{\n  \"question\": \"运行日志保留几天？\",\n  \"cache_hit\": false,\n  \"refused\": false,\n  \"refusal_reason\": null,\n  \"answer\": \"证据摘录（非大语言模型）：\\n[retention@v1:0-57] 运行日志保留7天。日志记录请求编号、耗时、状态和模型版本，不记录用户完整问题与密钥。排错使用匿名请求编号关联日志。\\n[upload@v1:0-70] 资料上传要求：仅上传获得授权的教学资料。上传前删除姓名、手机号码、身份证号等个人信息。原始资料保留30天，删除请求须同时处理索引副本与缓存。\"\n}\n{\n  \"question\": \"单次请求最多输出多少token，超时是多少秒？\",\n  \"cache_hit\": false,\n  \"refused\": false,\n  \"refusal_reason\": null,\n  \"answer\": \"证据摘录（非大语言模型）：\\n[budget@v1:0-78] 推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。\\n[retention@v1:0-57] 运行日志保留7天。日志记录请求编号、耗时、状态和模型版本，不记录用户完整问题与密钥。排错使用匿名请求编号关联日志。\"\n}\n{\n  \"question\": \"模拟服务的用户每周CPU推理配额是多少分钟？\",\n  \"cache_hit\": false,\n  \"refused\": false,\n  \"refusal_reason\": null,\n  \"answer\": \"证据摘录（非大语言模型）：\\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。\\n[queue@v1:0-79] 模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。\"\n}\nhit sequence A,B,C,A: [False, False, False, False]\ncache_entries: 2\nA,B,C,A ALL MISS: True\nprediction: 容量2按插入顺序淘汰，A被C挤出后再次请求应重新计算，A第四次为miss\n",
+  "stderr": ""
+}

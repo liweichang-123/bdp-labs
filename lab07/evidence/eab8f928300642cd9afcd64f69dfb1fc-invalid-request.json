@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311306",
+    "experiment_id": "07",
+    "run_id": "eab8f928300642cd9afcd64f69dfb1fc",
+    "captured_at": "2026-12-13T23:18:40.980950+00:00",
+    "stage": "invalid-request"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "./.venv/Scripts/python.exe",
+    "./submissions/lab07/evidence_probe_invalid.py"
+  ],
+  "exit_code": 0,
+  "stdout": "invalid-role status: 422\ninvalid-role body: {\n  \"detail\": \"1 validation error:\\n  {'type': 'literal_error', 'loc': ('body', 'role'), 'msg': \\\"Input should be 'public' or 'internal'\\\", 'input': 'administrator', 'ctx': {'expected': \\\"'public' or 'internal'\\\"}}\\n\\n  File \\\"C:\\\\Users\\\\Administrator\\\\Desktop\\\\BDP-main\\\\BDP-main\\\\coursekit\\\\service.py\\\", line 173, in ask_endpoint\\n    POST /ask\",\n  \"passed\": false,\n  \"_evidence\": {\n    \"schema_version\": 1,\n    \"student_id\": \"2410311306\",\n    \"experiment_id\": \"07\",\n    \"run_id\": \"82b0db42fa404b67aaa116fd0c626ca5\",\n    \"captured_at\": \"2026-12-13T23:17:10.842528+00:00\",\n    \"stage\": \"invalid_request-66471fc124e9\"\n  },\n  \"evidence_json_url\": \"/evidence-files/82b0db42fa404b67aaa116fd0c626ca5-invalid_request-66471fc124e9.json\",\n  \"evidence_html_url\": \"/evidence-files/82b0db42fa404b67aaa116fd0c626ca5-invalid_request-66471fc124e9.html\"\n}\nrecovery status: 200\nrecovery role: public\nrecovery answer: \"证据摘录（非大语言模型）：\\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。\\n[queue@v1:0-79] 模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。\"\nrecovery cache_hit: True\n",
+  "stderr": ""
+}
